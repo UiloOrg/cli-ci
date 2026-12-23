@@ -17,6 +17,15 @@
 pnpm add @uilo/cli-ci
 ```
 
+## 使用
+
+在仓库根目录或指定包目录执行：
+
+```bash
+pnpm run ci
+uilo-ci --root ./packages/demo
+```
+
 ## 命令
 
 ### `uilo-ci`
@@ -30,12 +39,3 @@ Uilo 仓库 CI 编排命令行
 | `-r, --root` | string  | —      | 仓库根目录       |
 | `-l, --lang` | string  | —      | 输出语言         |
 | `-j, --json` | boolean | —      | 以 JSON 输出结果 |
-
-## 使用
-
-在仓库根目录或指定包目录执行：
-
-```bash
-pnpm run ci
-uilo-ci --root ./packages/demo
-```

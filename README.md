@@ -17,6 +17,15 @@ Runs existing check scripts of a repository in a fixed order and skips missing o
 pnpm add @uilo/cli-ci
 ```
 
+## Usage
+
+Run from a repository root or a specific package directory:
+
+```bash
+pnpm run ci
+uilo-ci --root ./packages/demo
+```
+
 ## Commands
 
 ### `uilo-ci`
@@ -30,12 +39,3 @@ Uilo repository CI orchestration CLI
 | `-r, --root` | string  | —       | Repository root       |
 | `-l, --lang` | string  | —       | Output language       |
 | `-j, --json` | boolean | —       | Output result as JSON |
-
-## Usage
-
-Run from a repository root or a specific package directory:
-
-```bash
-pnpm run ci
-uilo-ci --root ./packages/demo
-```

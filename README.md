@@ -7,7 +7,6 @@ Runs existing check scripts of a repository in a fixed order and skips missing o
 **When to use**：Use locally or in CI to run format, lint, type, test and docs checks consistently.
 
 - Category: CLI
-- Since: 0.1.0
 - Repository: [UiloOrg/cli-ci](https://github.com/UiloOrg/cli-ci)
 - Documentation: [uiloorg.github.io/cli/cli/cli-ci](https://uiloorg.github.io/cli/cli/cli-ci)
 

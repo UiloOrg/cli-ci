@@ -7,7 +7,6 @@
 **何时使用**：在子仓本地或 CI 中统一触发格式、lint、类型、测试与文档检查时使用。
 
 - 分类：命令行
-- 起始版本：0.1.0
 - 仓库：[UiloOrg/cli-ci](https://github.com/UiloOrg/cli-ci)
 - 文档：[uiloorg.github.io/cli/zh-CN/cli/cli-ci](https://uiloorg.github.io/cli/zh-CN/cli/cli-ci)
 

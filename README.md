@@ -4,7 +4,7 @@ English | [简体中文](https://github.com/UiloOrg/cli-ci/blob/main/README.zh-C
 
 Runs existing check scripts of a repository in a fixed order and skips missing ones.
 
-**When to use**：Use locally or in CI to run format, lint, type, test and docs checks consistently.
+**When to use**: Use locally or in CI to run format, lint, type, test and docs checks consistently.
 
 - Category: CLI
 - Repository: [UiloOrg/cli-ci](https://github.com/UiloOrg/cli-ci)

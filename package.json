@@ -1,7 +1,7 @@
 {
   "name": "@uilo/cli-ci",
   "version": "1.0.0",
-  "description": "Uilo 仓库 CI 编排命令行：按顺序执行已有检查脚本",
+  "description": "Uilo repository CI orchestration CLI: runs existing check scripts in order",
   "repository": {
     "type": "git",
     "url": "https://github.com/UiloOrg/cli-ci.git"

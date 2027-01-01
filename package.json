@@ -1,6 +1,6 @@
 {
   "name": "@uilo/cli-ci",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "description": "Uilo repository CI orchestration CLI: runs existing check scripts in order",
   "repository": {
     "type": "git",
@@ -12,7 +12,8 @@
   },
   "files": [
     "src",
-    "locales"
+    "locales",
+    "CHANGELOG.md"
   ],
   "scripts": {
     "format": "prettier --write .",
@@ -22,18 +23,19 @@
     "test:rules": "uilo-agents-md check",
     "ci": "node src/cli.mjs",
     "prepare": "simple-git-hooks",
-    "prepublishOnly": "pnpm test"
+    "prepublishOnly": "uilo-release prepublish-guard"
   },
   "dependencies": {
     "@uilo/cli-i18n": "^1.0.0",
     "commander": "^12.1.0"
   },
   "devDependencies": {
-    "@uilo/config": "^1.0.0",
+    "@uilo/cli-agents-md": "^1.2.0",
+    "@uilo/cli-publish": "^1.0.0",
+    "@uilo/config": "^1.2.0",
     "eslint": "^9.17.0",
-    "prettier": "^3.4.2",
-    "@uilo/cli-agents-md": "^1.0.0",
     "lint-staged": "^15.2.11",
+    "prettier": "^3.4.2",
     "simple-git-hooks": "^2.11.1"
   },
   "engines": {

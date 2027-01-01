@@ -7,12 +7,23 @@
         "lang": "输出语言",
         "json": "以 JSON 输出结果"
       },
+      "browser": "准备 Playwright Chromium",
       "running": "执行：{step}",
       "skip": "跳过：{step}（未定义脚本）",
+      "summary": "执行 {executed} 项，跳过 {skipped} 项，耗时 {duration}s",
       "resultPassed": "CI 结果：通过",
       "resultFailed": "CI 结果：失败：{steps}",
       "error": {
-        "missingPackage": "{root} 下缺少 package.json"
+        "missingPackage": "{root} 下缺少 package.json",
+        "missingEngines": "package.json 缺少 engines.node",
+        "nodeVersion": "当前 Node {actual} 不满足 engines.node {expected}",
+        "missingPackageManager": "package.json 缺少 packageManager（pnpm@9.15.0）",
+        "pnpmUnavailable": "无法执行 pnpm 校验 packageManager",
+        "pnpmVersion": "当前 pnpm {actual} 与 packageManager {expected} 不一致",
+        "nvmrcVersion": "当前 Node {actual} 与 .nvmrc {expected} 不一致",
+        "missingCoreTest": "缺少核心 test 脚本且未声明 uilo.ci.allowMissingTest 豁免",
+        "allSkipped": "全部 CI 检查被跳过（没有可执行脚本）",
+        "timeout": "步骤 {step} 超过 {seconds}s 超时"
       }
     }
   }

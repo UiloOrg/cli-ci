@@ -7,12 +7,23 @@
         "lang": "Output language",
         "json": "Output result as JSON"
       },
+      "browser": "Prepare Playwright Chromium",
       "running": "Run: {step}",
       "skip": "Skip: {step} (script not defined)",
+      "summary": "Executed {executed}, skipped {skipped}, elapsed {duration}s",
       "resultPassed": "CI result: passed",
       "resultFailed": "CI result: failed: {steps}",
       "error": {
-        "missingPackage": "Missing package.json under {root}"
+        "missingPackage": "Missing package.json under {root}",
+        "missingEngines": "package.json is missing engines.node",
+        "nodeVersion": "Node {actual} does not satisfy engines.node {expected}",
+        "missingPackageManager": "package.json is missing packageManager (pnpm@9.15.0)",
+        "pnpmUnavailable": "Unable to execute pnpm to validate packageManager",
+        "pnpmVersion": "pnpm {actual} does not match packageManager {expected}",
+        "nvmrcVersion": "Node {actual} does not match .nvmrc {expected}",
+        "missingCoreTest": "Missing core test script and no explicit uilo.ci.allowMissingTest exemption",
+        "allSkipped": "All CI checks were skipped (no executable script)",
+        "timeout": "Step {step} timed out after {seconds}s"
       }
     }
   }
